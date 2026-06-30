@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "191e3d78-6855-4397-997d-cf10fe331319")
+	(paper "A4")
+	(lib_symbols)
+	(label "NEUTRAL"
+		(at 2.0957 8.5455 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d91c114-630f-46d8-abfb-115d48af8abe")
+	)
+)

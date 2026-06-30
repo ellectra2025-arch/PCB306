@@ -1,0 +1,122 @@
+(footprint "relay hf41f"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "HF41F RELAY"
+		(at 0 -5.19 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "44d53e80-e2bf-48c1-b043-1715056f2b59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "relay"
+		(at -1.51 4.92 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "825da00e-c204-4204-9449-466cdf877cd2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c062eca-7490-44dc-a37c-bec766a30670")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02b10f62-2dd5-4e15-80eb-05bda58bb822")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.02 -2.79)
+		(end 28.8 2.73)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3f5eeb71-f34a-4f79-866f-b6c8606e291c")
+	)
+	(fp_text user "relay"
+		(at -4.82 3.12 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fb46ecaf-3bb4-46c2-bdbf-8be121695fb4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0 90)
+		(size 2.3 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5897c676-eb00-4b57-8fbe-6d2ff6430895")
+	)
+	(pad "2" thru_hole oval
+		(at 3.78 0 90)
+		(size 2.3 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "04ebeca8-4d31-44c5-ad0f-d669e2eed80f")
+	)
+	(pad "3" thru_hole oval
+		(at 16.38 0 90)
+		(size 2.3 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "241e7cb7-e74c-4582-a18f-f25514831449")
+	)
+	(pad "4" thru_hole oval
+		(at 21.42 0 90)
+		(size 2.3 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ce975563-67fa-4284-b027-bea747dab582")
+	)
+	(pad "5" thru_hole oval
+		(at 26.46 0 90)
+		(size 2.3 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5fad2932-1cb2-4e73-903b-de18f634d48a")
+	)
+	(embedded_fonts no)
+)
